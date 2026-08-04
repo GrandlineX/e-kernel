@@ -1,6 +1,6 @@
-import { openConfigFolder } from '../../utils/fsUtil';
-import { IBaseKernelModule } from '../../lib';
-import { BaseAction } from '../../classes';
+import { openConfigFolder } from '../../utils/fsUtil.js';
+import { IBaseKernelModule } from '../../lib/index.js';
+import { BaseAction } from '../../classes/index.js';
 
 export default class ConfigOpenAction extends BaseAction {
   constructor(module: IBaseKernelModule<any, any, any>) {

@@ -1,5 +1,5 @@
-import { BaseAction, XActionEvent } from '../../classes';
-import { IBaseKernelModule } from '../../lib';
+import { BaseAction, XActionEvent } from '../../classes/index.js';
+import { IBaseKernelModule } from '../../lib/index.js';
 
 export default class ConfigSetAction extends BaseAction {
   constructor(module: IBaseKernelModule<any, any, any>) {

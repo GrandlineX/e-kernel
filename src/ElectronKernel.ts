@@ -1,11 +1,11 @@
 import CoreKernel, { CoreLogger, ICoreCClient, XUtil } from '@grandlinex/core';
 import { app, BrowserWindow, Tray } from 'electron';
 import * as Path from 'path';
-import { ElectronGlobals, IKernel, KernelWindowName } from './lib';
-import ElectronKernelModule from './ElectronKernelModule';
-import createWindow from './components/createWindow';
-import initTray from './components/initTray';
-import WindowManager from './classes/WindowManager';
+import { WindowManager } from './classes/index.js';
+import { ElectronGlobals, IKernel, KernelWindowName } from './lib/index.js';
+import ElectronKernelModule from './ElectronKernelModule.js';
+import initTray from './components/initTray.js';
+import createWindow from './components/createWindow.js';
 
 /**
  *  @class ElectronKernel

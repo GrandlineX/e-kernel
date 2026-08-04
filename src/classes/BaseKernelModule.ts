@@ -1,6 +1,7 @@
 import { CoreKernelModule, IDataBase } from '@grandlinex/core';
-import { BaseClient } from 'classes';
-import { IBaseCache, IBaseKernelModule, IKernel } from '../lib';
+
+import { IBaseCache, IBaseKernelModule, IKernel } from '../lib/index.js';
+import { BaseClient } from './index.js';
 
 export default abstract class BaseKernelModule<
     T extends IDataBase<any, any> | null,

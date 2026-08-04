@@ -2,10 +2,27 @@
   "name": "@grandlinex/e-kernel",
   "version": "1.2.0",
   "description": "GrandLineX Electron Kernel",
-  "main": "dist/index.js",
-  "types": "dist/index.d.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/mjs/index.d.ts",
+        "default": "./dist/mjs/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.ts",
+        "default": "./dist/cjs/index.js"
+      }
+    }
+  },
+  "types": "dist/cjs/index.d.ts",
+  "main": "dist/cjs/index.js",
+  "module": "dist/mjs/index.js",
   "scripts": {
-    "buildprep": "tsc",
+    "buildprep": "npm run build-mjs && npm run build-cjs && npm run build-fix",
+    "build-mjs": "tsc",
+    "build-cjs": "tsc -p tsconfig-cjs.json",
+    "build-fix": "node ./node_modules/@grandlinex/core/fix.js",
     "test-run": "npm run buildprep && electron-forge start",
     "test-build": "npm run buildprep && electron-forge package ",
     "rebuild": "electron-rebuild",

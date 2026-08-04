@@ -1,6 +1,6 @@
-import { BaseAction, XActionEvent } from '../../classes';
-import { IBaseKernelModule } from '../../lib';
-import showNotification from '../../utils/showNotification';
+import { BaseAction, XActionEvent } from '../../classes/index.js';
+import { IBaseKernelModule } from '../../lib/index.js';
+import showNotification from '../../utils/showNotification.js';
 
 export default class AlertAction extends BaseAction {
   constructor(module: IBaseKernelModule<any, any, any>) {

@@ -1,7 +1,7 @@
-import ElectronKernel from '../ElectronKernel';
+
 import { XUtil } from '@grandlinex/core';
 import { app } from 'electron';
-import installExtension, { REACT_DEVELOPER_TOOLS, REDUX_DEVTOOLS,  } from 'electron-devtools-installer';
+import ElectronKernel from '../ElectronKernel.js';
 
 const appName = 'TestKernel';
 const appCode = 'tkernel';
@@ -15,8 +15,8 @@ kernel.on("pre",async (ik)=>{
 
   const ek =(ik as ElectronKernel );
   app.whenReady().then(async () => {
-    await installExtension(REACT_DEVELOPER_TOOLS)
-    await installExtension(REDUX_DEVTOOLS)
+/*    await installExtension(REACT_DEVELOPER_TOOLS)
+    await installExtension(REDUX_DEVTOOLS)*/
   });
   ek.electronPre();
 })

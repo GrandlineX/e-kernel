@@ -1,9 +1,14 @@
 import { app, BrowserWindow } from 'electron';
 import * as Path from 'path';
 import { CMap } from '@grandlinex/core';
-import { ElectronGlobals, IKernel, IWindow, KernelWindowName } from '../lib';
-import isDev from '../utils/isDev';
 import BrowserWindowConstructorOptions = Electron.BrowserWindowConstructorOptions;
+import {
+  ElectronGlobals,
+  IKernel,
+  IWindow,
+  KernelWindowName,
+} from '../lib/index.js';
+import isDev from '../utils/isDev.js';
 
 export default class WindowManager implements IWindow {
   private kernel: IKernel;

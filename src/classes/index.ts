@@ -6,11 +6,11 @@ import {
   CoreLoopService as BaseLoopService,
   CoreService as BaseService,
 } from '@grandlinex/core';
-import WindowManager from './WindowManager';
-import BaseKernelModule from './BaseKernelModule';
-import { GLXElectronAPI, ICoreFunctions, IWindowFunctions } from './preload';
+import WindowManager from './WindowManager.js';
+import BaseKernelModule from './BaseKernelModule.js';
+import { GLXElectronAPI, ICoreFunctions, IWindowFunctions } from './preload.js';
 
-export * from './BaseAction';
+export * from './BaseAction.js';
 
 export {
   WindowManager,
