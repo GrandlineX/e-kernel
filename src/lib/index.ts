@@ -1,4 +1,4 @@
-import {
+import type {
   ICoreAction,
   ICoreBridge,
   ICoreCache,
@@ -10,7 +10,11 @@ import {
   ICoreService,
   IDataBase,
 } from '@grandlinex/core';
-import { BrowserWindow, BrowserWindowConstructorOptions, Tray } from 'electron';
+import {
+  BrowserWindow,
+  type BrowserWindowConstructorOptions,
+  Tray,
+} from 'electron';
 
 export enum KernelWindowName {
   'PRELOAD' = 'PRELOAD',

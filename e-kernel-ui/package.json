@@ -1,6 +1,6 @@
 {
   "name": "@grandlinex/e-kernel-ui",
-  "version": "1.2.0",
+  "version": "3.0.0",
   "description": "GrandLineX Electron Kernel - UI",
   "main": "",
   "types": "index.d.ts",

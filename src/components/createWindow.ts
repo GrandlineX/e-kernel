@@ -1,5 +1,5 @@
 import { BrowserWindow } from 'electron';
-import { IKernel, KernelWindowName } from '../lib';
+import { type IKernel, KernelWindowName } from '../lib';
 
 export default async function createWindow(kernel: IKernel) {
   const wm = kernel.getWindowManager();

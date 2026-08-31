@@ -1,7 +1,7 @@
 import { BackgroundService } from '@grandlinex/core';
-import { BaseKernelModule } from './classes/index.js';
-import { IKernel } from './lib/index.js';
-import * as A from './action/index.js';
+import { BaseKernelModule } from './classes/index';
+import type { IKernel } from './lib/index';
+import * as A from './action/index';
 
 export default class ElectronKernelModule extends BaseKernelModule<
   null,

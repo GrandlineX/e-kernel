@@ -1,4 +1,4 @@
-import { IBaseKernelModule } from '../../lib';
+import type { IBaseKernelModule } from '../../lib';
 import { BaseAction } from '../../classes';
 
 export default class DevModeAction extends BaseAction {

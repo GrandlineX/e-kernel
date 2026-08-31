@@ -1,5 +1,5 @@
 import { BaseAction } from '../../classes';
-import { IBaseKernelModule } from '../../lib';
+import type { IBaseKernelModule } from '../../lib';
 
 export default class MinimizeAction extends BaseAction {
   constructor(moduel: IBaseKernelModule<any, any, any>) {

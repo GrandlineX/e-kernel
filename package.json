@@ -1,34 +1,44 @@
 {
   "name": "@grandlinex/e-kernel",
-  "version": "1.2.0",
+  "version": "3.0.0",
   "description": "GrandLineX Electron Kernel",
   "type": "module",
   "exports": {
     ".": {
       "import": {
-        "types": "./dist/mjs/index.d.ts",
-        "default": "./dist/mjs/index.js"
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
       },
       "require": {
-        "types": "./dist/cjs/index.d.ts",
-        "default": "./dist/cjs/index.js"
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
       }
-    }
+    },
+    "./dev": {
+      "import": {
+        "types": "./dist/dev/index.d.mts",
+        "default": "./dist/dev/index.mjs"
+      },
+      "require": {
+        "types": "./dist/dev/index.d.cts",
+        "default": "./dist/dev/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
   },
-  "types": "dist/cjs/index.d.ts",
-  "main": "dist/cjs/index.js",
-  "module": "dist/mjs/index.js",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.cts",
   "scripts": {
-    "buildprep": "npm run build-mjs && npm run build-cjs && npm run build-fix",
-    "build-mjs": "tsc",
-    "build-cjs": "tsc -p tsconfig-cjs.json",
-    "build-fix": "node ./node_modules/@grandlinex/core/fix.js",
-    "test-run": "npm run buildprep && electron-forge start",
-    "test-build": "npm run buildprep && electron-forge package ",
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "typecheck": "tsc --noEmit",
+    "test-run": "npm run build && electron-forge start",
+    "test-build": "npm run build && electron-forge package ",
     "rebuild": "electron-rebuild",
     "lint": "eslint src",
     "makeDocs": "typedoc",
-    "buildPack": "tsc && npm pack"
+    "buildPack": "npm run build && npm pack"
   },
   "keywords": [
     "typescript",
@@ -42,10 +52,10 @@
   },
   "license": "BSD-3-Clause",
   "dependencies": {
-    "@electron/rebuild": "4.0.1",
-    "@grandlinex/core": "1.2.0",
-    "electron": "38.6.0",
-    "node-abi": "4.17.0"
+    "@electron/rebuild": "4.2.0",
+    "@grandlinex/core": "3.0.0",
+    "electron": "44.0.0",
+    "node-abi": "4.35.0"
   },
   "config": {
     "forge": {
@@ -60,12 +70,11 @@
     }
   },
   "devDependencies": {
-    "@electron-forge/cli": "7.10.2",
+    "@electron-forge/cli": "7.11.2",
     "@types/node": "22.15.3",
     "@typescript-eslint/eslint-plugin": "7.18.0",
     "@typescript-eslint/parser": "7.18.0",
-    "cross-env": "7.0.3",
-    "electron": "38.6.0",
+    "electron": "44.0.0",
     "electron-devtools-installer": "4.0.0",
     "eslint": "8.57.0",
     "eslint-config-airbnb": "19.0.4",
@@ -75,9 +84,9 @@
     "eslint-plugin-jsx-a11y": "6.9.0",
     "eslint-plugin-prettier": "5.2.1",
     "prettier": "3.3.3",
-    "ts-loader": "9.5.1",
-    "ts-node": "10.9.2",
-    "typedoc": "0.28.14",
+    "tsx": "4.23.13",
+    "tsdown": "0.22.14",
+    "typedoc": "0.28.20",
     "typescript": "5.9.3"
   },
   "repository": {

@@ -1,5 +1,5 @@
 import { dialog, shell } from 'electron';
-import { ICoreKernel, StoreGlobal } from '@grandlinex/core';
+import { type ICoreKernel, StoreGlobal } from '@grandlinex/core';
 
 export async function getFile() {
   return dialog.showOpenDialog({

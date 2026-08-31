@@ -1,6 +1,6 @@
-import { CoreAction, ICoreClient, IDataBase } from '@grandlinex/core';
-import { ipcMain, IpcMainInvokeEvent } from 'electron';
-import { IBaseAction, IBaseCache, IKernel } from '../lib';
+import { CoreAction, type ICoreClient, type IDataBase } from '@grandlinex/core';
+import { ipcMain, type IpcMainInvokeEvent } from 'electron';
+import type { IBaseAction, IBaseCache, IKernel } from '../lib';
 
 export type XActionEvent<D = any> = {
   raw: IpcMainInvokeEvent;

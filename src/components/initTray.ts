@@ -1,6 +1,6 @@
 import { Menu, Tray } from 'electron';
-import createWindow from './createWindow.js';
-import { ElectronGlobals, IKernel } from '../lib/index.js';
+import createWindow from './createWindow';
+import { ElectronGlobals, type IKernel } from '../lib/index';
 
 export default function initTray(kernel: IKernel) {
   if (kernel.getTray() !== null) {

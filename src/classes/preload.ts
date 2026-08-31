@@ -1,5 +1,5 @@
 import { contextBridge, ipcRenderer } from 'electron';
-import { ConfigType } from '@grandlinex/core';
+import type { ConfigType } from '@grandlinex/core';
 
 export const windowFunctions = {
   close: () => ipcRenderer.invoke('window-close'),

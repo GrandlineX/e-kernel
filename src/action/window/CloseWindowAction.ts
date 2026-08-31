@@ -1,5 +1,5 @@
 import { BaseAction } from '../../classes';
-import { IBaseKernelModule, KernelWindowName } from '../../lib';
+import { type IBaseKernelModule, KernelWindowName } from '../../lib';
 
 export default class CloseWindowAction extends BaseAction {
   constructor(moduel: IBaseKernelModule<any, any, any>) {

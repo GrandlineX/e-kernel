@@ -1,6 +1,6 @@
-import { IDataBase } from '@grandlinex/core';
-import { BaseAction, XActionEvent } from '../../classes/index.js';
-import { IBaseKernelModule } from '../../lib/index.js';
+import type { IDataBase } from '@grandlinex/core';
+import { BaseAction, type XActionEvent } from '../../classes/index';
+import type { IBaseKernelModule } from '../../lib/index';
 
 export default class ConfigSetAction extends BaseAction<IDataBase<any, any>> {
   constructor(module: IBaseKernelModule<any, any, any>) {

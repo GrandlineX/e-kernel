@@ -25,3 +25,7 @@ coverage
 junit.xml
 .github
 e-kernel-ui
+tsdown.config.ts
+vitest.config.ts
+e-kernel.iml
+CHANGELOG.md

@@ -1,6 +1,6 @@
 import { XUtil } from '@grandlinex/core';
-import { BaseAction, XActionEvent } from '../../classes';
-import { IBaseKernelModule, KernelWindowName } from '../../lib';
+import { BaseAction, type XActionEvent } from '../../classes';
+import { type IBaseKernelModule, KernelWindowName } from '../../lib';
 
 export default class MainWindowAction extends BaseAction {
   constructor(moduel: IBaseKernelModule<any, any, any>) {
