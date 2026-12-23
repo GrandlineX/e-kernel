@@ -10,13 +10,12 @@
 
 Part of [GrandLineX](https://www.grandlinex.com/), a modular TypeScript framework for servers and desktop apps.
 
-> **Version 4 is an alpha version.** Install it with the tag `alpha`, without it npm installs
-> the latest stable version. All GrandLineX packages need the same major and minor version.
+All GrandLineX packages in a project need the same major and minor version.
 
 ## Install
 
 ```sh
-npm install @grandlinex/e-kernel@alpha
+npm install @grandlinex/e-kernel
 npm install -D electron@44.0.0
 ```
 
