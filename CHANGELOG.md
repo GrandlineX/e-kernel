@@ -1,6 +1,32 @@
 # Change log
 All notable changes to this project will be documented in this file.
 
+## [3.0.0] - 2026-08-31
+Contains breaking changes, see [MIGRATION.md](MIGRATION.md).
+### Changed
+- Breaking: update Electron from 38 to 44
+- Breaking: update core from 1.2 to 3.0.0
+- The package can be used as ES module and as CommonJS
+
+## [1.2.0] - 2025-11-07
+### Added
+- `WindowManager.sendMessage`: sends a message to a window
+### Changed
+- Breaking: actions receive an `XActionEvent` instead of single arguments
+- Breaking: `openNewWindow` returns a promise
+### Removed
+- Breaking: `getEKernel` in actions, use `getKernel`
+
+## [1.0.2] - 2025-04-30
+### Changed
+- Update dependencies
+### Fixed
+- Reading a setting in the preload script called the action for writing
+
+## [1.0.0 - 1.0.1] - 2024-08-04
+### Changed
+- Update dependencies
+
 ## [0.30.7]
 ### Fixed
 - Fix the WindowManager`window:close` action not working properly
