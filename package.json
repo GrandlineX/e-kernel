@@ -14,16 +14,6 @@
         "default": "./dist/index.cjs"
       }
     },
-    "./dev": {
-      "import": {
-        "types": "./dist/dev/index.d.mts",
-        "default": "./dist/dev/index.mjs"
-      },
-      "require": {
-        "types": "./dist/dev/index.d.cts",
-        "default": "./dist/dev/index.cjs"
-      }
-    },
     "./package.json": "./package.json"
   },
   "main": "./dist/index.cjs",
@@ -33,6 +23,7 @@
     "build": "tsdown",
     "dev": "tsdown --watch",
     "typecheck": "tsc --noEmit",
+    "test-electron": "node tests/electron/run.mjs",
     "test-run": "npm run build && electron-forge start",
     "test-build": "npm run build && electron-forge package ",
     "rebuild": "electron-rebuild",

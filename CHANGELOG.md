@@ -2,8 +2,17 @@
 All notable changes to this project will be documented in this file.
 
 ## [4.0.0-alpha.1] - Unreleased
+Contains breaking changes, see [MIGRATION.md](MIGRATION.md).
+### Added
+- `npm run test-electron`: starts the build in a real Electron, as ES module and as CommonJS
 ### Changed
 - Breaking: needs exactly `@grandlinex/core` 4.0.0-alpha.1
+### Fixed
+- The preload script is part of the package again, so `window.glxApi` is available without a script of your own
+- The kernel starts from an ES module, before it stopped with `__dirname is not defined`
+- The start no longer hangs if Electron is ready before `kernel.start()` is called
+### Removed
+- Breaking: the export `@grandlinex/e-kernel/dev`, it never contained a file
 
 ## [3.0.0] - 2026-08-31
 Not published on npm, part of version 4.

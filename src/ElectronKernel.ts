@@ -90,12 +90,10 @@ export default class ElectronKernel
 
   async electronPre(): Promise<unknown> {
     this.debug('preload');
-    return new Promise((resolve) => {
-      app.on('ready', async () => {
-        await this.setPreload('Starting');
-        resolve(undefined);
-      });
-    });
+    // Unlike the event, this also works if Electron is ready already
+    await app.whenReady();
+    await this.setPreload('Starting');
+    return undefined;
   }
 
   async electronStart(): Promise<unknown> {

@@ -36,7 +36,7 @@ export default class WindowManager implements IWindow {
     const frame = store.get(ElectronGlobals.GLX_WINDOW_FRAME);
     const preload =
       store.get(ElectronGlobals.GLX_PRELOAD_JS) ||
-      Path.join(__dirname, 'preload.js');
+      Path.join(__dirname, 'preload.cjs');
     const conf: BrowserWindowConstructorOptions = {
       width: width ? parseInt(width, 10) : 1024,
       height: height ? parseInt(height, 10) : 600,
