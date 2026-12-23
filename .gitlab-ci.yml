@@ -6,8 +6,6 @@ include:
  - project: 'grandlinex/templates'
    file: '/build/electron-bundle.yml'
  - project: 'grandlinex/templates'
-   file: '/sonar/electron-sonar.yml'
- - project: 'grandlinex/templates'
    file: '/deploy/npm-deploy.yml'
  - project: 'grandlinex/templates'
    file: '/update/update-glx.yml'

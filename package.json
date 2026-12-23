@@ -1,7 +1,7 @@
 {
   "name": "@grandlinex/e-kernel",
   "version": "4.0.0-alpha.1",
-  "description": "GrandLineX Electron Kernel",
+  "description": "The module system of GrandLineX for Electron desktop apps",
   "type": "module",
   "exports": {
     ".": {
@@ -82,9 +82,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/GrandlineX/e-kernel.git"
+    "url": "git+https://github.com/GrandlineX/e-kernel.git"
   },
   "engines": {
     "node": ">=22.12.0"
+  },
+  "homepage": "https://www.grandlinex.com/docs/packages/e-kernel/",
+  "bugs": {
+    "url": "https://github.com/GrandlineX/e-kernel/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

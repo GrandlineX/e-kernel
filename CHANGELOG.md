@@ -7,6 +7,7 @@ Contains breaking changes, see [MIGRATION.md](MIGRATION.md).
 - `npm run test-electron`: starts the build in a real Electron, as ES module and as CommonJS
 ### Changed
 - Breaking: needs exactly `@grandlinex/core` 4.0.0-alpha.1
+- The README describes installation, use and settings, and links to the new documentation
 ### Fixed
 - The preload script is part of the package again, so `window.glxApi` is available without a script of your own
 - The kernel starts from an ES module, before it stopped with `__dirname is not defined`
