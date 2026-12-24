@@ -1,6 +1,6 @@
 {
   "name": "@grandlinex/e-kernel",
-  "version": "4.0.0-alpha.1",
+  "version": "4.0.0",
   "description": "The module system of GrandLineX for Electron desktop apps",
   "type": "module",
   "exports": {
@@ -44,7 +44,7 @@
   "license": "BSD-3-Clause",
   "dependencies": {
     "@electron/rebuild": "4.2.0",
-    "@grandlinex/core": "4.0.0-alpha.1",
+    "@grandlinex/core": "~4.0.0",
     "electron": "44.0.0",
     "node-abi": "4.35.0"
   },

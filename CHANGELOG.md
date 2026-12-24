@@ -1,17 +1,14 @@
 # Change log
 All notable changes to this project will be documented in this file.
 
-## [Unreleased]
-### Changed
-- The npm package no longer contains `MIGRATION.md`, it is in the repository
-
-## [4.0.0-alpha.1] - Unreleased
+## [4.0.0] - 2026-12-24
 Contains breaking changes, see [MIGRATION.md](MIGRATION.md).
 ### Added
 - `npm run test-electron`: starts the build in a real Electron, as ES module and as CommonJS
 ### Changed
-- Breaking: needs exactly `@grandlinex/core` 4.0.0-alpha.1
+- Breaking: needs `@grandlinex/core` 4.0, any patch version
 - The README describes installation, use and settings, and links to the new documentation
+- The npm package no longer contains `MIGRATION.md`, it is in the repository
 ### Fixed
 - The preload script is part of the package again, so `window.glxApi` is available without a script of your own
 - The kernel starts from an ES module, before it stopped with `__dirname is not defined`
